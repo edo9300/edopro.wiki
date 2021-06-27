@@ -4,4 +4,4 @@
 
 Documentation by kevinlul
 
-Reach out to KODER#9280 on Discord to work with us and contribute!
+Reach out on Discord to work with us and contribute!
